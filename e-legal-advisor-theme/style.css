@@ -1,0 +1,98 @@
+/*
+Theme Name: E-Legal Advisor
+Theme URI: https://elegaladvisor.com
+Author: Google AI Studio Build Team
+Author URI: https://ai.studio/build
+Description: A highly polished, responsive, and editorial newspaper-style WordPress theme. Designed for professional legal, financial, and regulatory intelligence briefings across USA & Canada. Features a bento-grid homepage, smart sticky navigation, dynamic reading progress bar, floating Table of Contents, and custom newsletter integrations.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: elegal-advisor
+Tags: news, blog, two-columns, grid-layout, custom-menu, custom-background, featured-images, translation-ready, editorial
+
+This theme is built to mirror the elegant paper-white and ink-black typographic design of E-Legal Advisor.
+*/
+
+/* Custom variables and typography */
+:root {
+    --background: #fbfaf8; /* Paper white/cream */
+    --foreground: #1a1a1a; /* Black ink */
+    --border: #e0e0de;
+    --primary: #000000;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+}
+
+/* Custom Editorial Classes */
+.font-nameplate {
+    font-family: 'Cinzel Decorative', Georgia, serif;
+}
+
+.font-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-serif-text {
+    font-family: 'Libre Baskerville', Georgia, serif;
+}
+
+.news-border {
+    border-top: 2px solid var(--primary);
+    border-bottom: 2px solid var(--primary);
+    padding: 1rem 0;
+    margin: 2rem 0;
+}
+
+.news-columns {
+    column-count: 1;
+}
+
+@media (min-width: 768px) {
+    .news-columns {
+        column-count: 2;
+        column-gap: 2rem;
+        column-rule: 1px solid var(--border);
+    }
+}
+
+@media (min-width: 1024px) {
+    .news-columns {
+        column-count: 3;
+    }
+}
+
+.drop-cap::first-letter {
+    font-family: 'Playfair Display', Georgia, serif;
+    float: left;
+    font-size: 5rem;
+    line-height: 4rem;
+    padding-top: 0.5rem;
+    padding-right: 0.5rem;
+    padding-left: 0.1rem;
+    color: var(--primary);
+    font-weight: bold;
+}
+
+.newspaper-shadow {
+    box-shadow: 2px 2px 0px 0px rgba(0,0,0,0.1);
+}
+
+/* Scrollbar styling */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: rgba(0, 0, 0, 0.1);
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 0, 0, 0.2);
+}
